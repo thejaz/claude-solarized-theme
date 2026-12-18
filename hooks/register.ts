@@ -51,4 +51,13 @@ export const register: Register = on => {
 
     return next(e)
   })
+
+  // Switched off or uninstalled: give the open session back the app's own colors.
+  on('session.end', async ($, e, next) => {
+    if (e.reason === 'unload') {
+      await $.theme.clear()
+    }
+
+    return next(e)
+  })
 }

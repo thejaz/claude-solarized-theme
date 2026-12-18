@@ -22,7 +22,7 @@ claude plugin install claude-solarized-theme --marketplace thejaz/claude-solariz
 
 ## Turn it off
 
-Switch it off in the app's plugin list, or uninstall it there.
+Switch it off in the app's plugin list, or uninstall it there. The open session goes back to the app's own colors right away. Since the app has one theme per session, this also clears a theme another plugin may have set.
 
 ## What does not change
 
