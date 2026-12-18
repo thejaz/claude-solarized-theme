@@ -1,0 +1,5 @@
+{
+  "name": "claude-solarized-theme",
+  "owner": { "name": "thejaz" },
+  "plugins": [{ "name": "claude-solarized-theme", "source": "./" }]
+}
